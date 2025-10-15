@@ -1,0 +1,128 @@
+@font-face {
+    font-family:Helvetica;
+    src: url(./Helvetica.ttf);
+}
+@font-face {
+    font-family: Machina;
+    src: url(./NeueMachina-Light_gwWCZxVuQl.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: black;
+}
+
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: 15px 80px;
+  position: fixed;
+  width: 100%;
+}
+
+.nav1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.nav1 img {
+    height: 40px;
+    width: 40px;
+}
+
+.nav1 h4 {
+    font-size: 1.1em;
+    font-family: Machina;
+}
+
+.nav2 {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.nav2 h6 {
+    font-size: 1rem;
+    font-family: Machina;
+    font-weight: 100;
+    cursor: pointer;
+}
+.nav2 h6 i{
+    font-size: 20px;
+}
+
+.nav2 img {
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+}
+.nav2 .icon{
+    display: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer
+}
+
+.nav3 {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    display: none;
+}
+
+.nav3 h6 {
+    font-size: 1rem;
+    font-family: Machina;
+    font-weight: 100;
+    cursor: pointer;
+}
+
+.nav3 img {
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+}
+.nav3 .icon{
+    color: white;
+    font-size: 25px;
+    cursor: pointer
+}
+
+
+@media (max-width: 600px) {
+    nav{
+        padding: 20px 25px;
+    }
+    .nav1 h4{
+        font-size: 12px;
+    }
+  .nav2 h6,
+  .nav2 img {
+    display: none;
+  }
+  .nav h4{
+    font-size: 12px;
+  }
+  .nav3 {
+    display: flex;
+  }
+
+}
+
+
